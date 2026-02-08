@@ -1,0 +1,15 @@
+services:
+    app-php-cli:
+        build:
+            context: docker
+            dockerfile: php-cli/Dockerfile
+            args:
+                GID: ${GID:-1000}
+                UID: ${UID:-1000}
+        volumes:
+            - ./:/app
+        networks:
+            - app-network
+networks:
+    app-network:
+        driver: bridge

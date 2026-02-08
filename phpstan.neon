@@ -1,0 +1,13 @@
+parameters:
+  level: 8
+  paths:
+    - src
+    - tests
+  checkMissingIterableValueType: true
+  checkMissingCallableSignature: true
+  reportUnmatchedIgnoredErrors: false
+  ignoreErrors:
+    -
+      message: '#Access to an undefined property PHPUnit\\Framework\\TestCase::\$#'
+      paths:
+        - tests/Feature
